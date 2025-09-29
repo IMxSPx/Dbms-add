@@ -1,0 +1,65 @@
+Addition: 
+declare
+a number(3);
+b number(3);
+c number(3);
+begin
+a:=35;
+b:=15;
+c:=a+b;
+dbms_output.put_line('Addition of two numbers : '|| c);
+end;
+/
+Circle:
+declare
+r float;
+a float;
+begin
+for r in 5..9 loop
+a:=3.14*r*r;
+insert into circlearea values(r,a);
+end loop;
+end;
+/
+Even:
+declare
+a number(3);
+b number(3);
+begin
+a:=1;
+b:=&b;
+while a<=b loop
+if mod(a,2)=0 then
+dbms_output.put_line('number is even'||a);
+end if;
+a:=a+1;
+end loop;
+end;
+/
+Odd:
+declare
+a number(3);
+b number(3);
+begin
+a:=1;
+b:=&b;
+while a<=b loop
+if mod(a,2)!=0 then
+dbms_output.put_line('number is odd'||a);
+end if;
+a:=a+1;
+end loop;
+end;
+/
+Even odd:
+declare
+a number(3);
+begin
+a:=&a;
+if mod(a,2)=0 then
+dbms_output.put_line('number is even'||a);
+else
+dbms_output.put_line('number is odd'||a);
+end if;
+end;
+/
